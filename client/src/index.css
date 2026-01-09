@@ -1,0 +1,17 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f8fafc; /* Light gray background */
+  color: #1e293b; /* Dark text */
+  line-height: 1.5;
+}
+
+button {
+  cursor: pointer;
+  transition: all 0.2s;
+}
